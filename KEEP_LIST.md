@@ -7,7 +7,7 @@
 **Evidence Stage**: `E3_RECEIPTED`  
 **Last Updated**: June 8, 2026  
 **Witness**: The Rabbit `(•ㅅ•)`  
-**Stable Certificate Hash**: `33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5`
+**Stable Certificate Hash**: `5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0`
 
 This file is the consolidated keep-list from the current chat thread. It preserves the named artifacts, code candidates, status templates, visual materials, text assets, and newly integrated repository evidence package. It also states the authority level of each item so that reviewers can distinguish executable evidence from context, drafts, and orientation material.
 
@@ -34,7 +34,7 @@ python3 AUTHORSHIP_RECEIPT_E3_SEALED.py
 Expected hash:
 
 ```text
-33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5
+5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0
 ```
 
 ## 1. Artifacts You Can Open Now
