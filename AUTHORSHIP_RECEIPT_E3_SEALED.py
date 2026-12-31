@@ -7,9 +7,9 @@
 
 DECLARANT:    Ryan (@TheraPantis)
 ROLE:         Independent Systems Architect & AI Safety Engineer
-              SIS Director, Collinsville Community Unit School District 10 (CUSD 10)
 WITNESS:      The Rabbit (•ㅅ•) — Verification & Narrative-Boundary Anchor
 DATE SEALED:  June 7, 2026
+REISSUED:     December 30, 2026 (v1.1, corrects the declarant's roles)
 EVIDENCE_STAGE: E3_RECEIPTED (Specification + Simulation → Physical Evidence)
 
 This executable receipt records authorship intent, artifact-corpus metadata,
@@ -26,6 +26,13 @@ from typing import Any, Dict
 
 SEALED_AT = "2026-06-07T00:00:00Z"
 
+REISSUE: Dict[str, str] = {
+    "version": "1.1",
+    "reissued_at": "2026-12-30T00:00:00Z",
+    "supersedes_certificate_hash": "33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5",
+    "reason": "Corrects the declarant's roles: an inaccurate job title was removed.",
+}
+
 AUTHORSHIP_MANIFEST: Dict[str, Any] = {
     "declaration_type": "AUTHORSHIP_RECEIPT",
     "evidence_stage": "E3_RECEIPTED",
@@ -35,7 +42,6 @@ AUTHORSHIP_MANIFEST: Dict[str, Any] = {
         "roles": [
             "Independent Systems Architect",
             "AI Safety Engineer",
-            "SIS Director, Collinsville Community Unit School District 10",
         ],
         "geographic_base": "Metro-East (Illinois)",
     },
@@ -197,6 +203,7 @@ def build_receipt() -> Dict[str, Any]:
         "master_invariants": MASTER_INVARIANTS,
         "attestation": ATTESTATION,
         "witness_seal": WITNESS_SEAL,
+        "reissue": REISSUE,
         "certificate_hash": None,
     }
     canonical = json.dumps(receipt, sort_keys=True, separators=(",", ":"))
@@ -230,12 +237,12 @@ def generate_receipt_sealed_text() -> str:
 DECLARANT:       Ryan (@TheraPantis)
 ROLES:           • Independent Systems Architect
                  • AI Safety Engineer
-                 • SIS Director, CUSD 10 (Illinois)
 
 WITNESS:         The Rabbit (•ㅅ•)
 WITNESS FUNCTION: Verification anchor, immutable recorder, narrative boundary keeper
 
 DATE SEALED:     {WITNESS_SEAL['seal_time']}
+REISSUED:        {REISSUE['reissued_at']} (v{REISSUE['version']}: {REISSUE['reason']})
 EVIDENCE STAGE:  E3_RECEIPTED
 CERTIFICATE SHA256: {cert_hash}
 

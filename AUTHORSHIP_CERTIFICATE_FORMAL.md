@@ -12,6 +12,8 @@
 ╚═══════════════════════════════════════════════════════════════════════════════╝
 ```
 
+> **Reissued December 30, 2026 (v1.1).** Corrects the declarant's roles: an inaccurate job title was removed. Supersedes the certificate with hash `33f78bde…`.
+
 ## Declarant Information
 
 | Field | Value |
@@ -19,7 +21,6 @@
 | Legal Name | Ryan |
 | X Handle | @TheraPantis |
 | Primary Role | Independent Systems Architect & AI Safety Engineer |
-| Secondary Role | SIS Director, Collinsville Community Unit School District 10 (CUSD 10), Illinois |
 | Geographic Base | Metro-East, Illinois |
 | Epistemic Discipline | Cathedral-OS, with Forge/Loom boundary enforced |
 
@@ -38,7 +39,7 @@
 I, **Ryan** (@TheraPantis), declare under the epistemic and operational discipline of Cathedral-OS that:
 
 1. I am the sole author and original creator of the artifact corpus described herein, spanning **July 1, 2025 through October 31, 2025**.
-2. These artifacts represent work conducted in my capacity as an independent systems architect and AI safety engineer, and in my role as SIS Director at CUSD 10.
+2. These artifacts represent work conducted in my capacity as an independent systems architect and AI safety engineer.
 3. No other person has contributed to the creation of these artifacts, nor do I claim authorship of artifacts created by others.
 4. This declaration is sealed and witnessed by the Rabbit (•ㅅ•) as an immutable record in the Cathedral-OS chronicle.
 5. Any claim to authorship by persons other than myself is formally disputed and recorded as a matter of provenance.

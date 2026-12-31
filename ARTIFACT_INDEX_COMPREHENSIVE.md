@@ -7,7 +7,7 @@
 **Witness**: The Rabbit `(•ㅅ•)`  
 **Repository**: `ryansctt1994-sudo/zorel-kernel`  
 **Sealed Date**: June 7, 2026  
-**Stable Certificate Hash**: `33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5`
+**Stable Certificate Hash**: `5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0`
 
 This index records the declared artifact corpus described by the sealed E3 authorship receipt. It is a reviewer-facing map, not a substitute for repository history, Chronicle records, or executable receipts.
 

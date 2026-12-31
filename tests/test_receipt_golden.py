@@ -1,7 +1,7 @@
 """Golden-hash tests for the sealed authorship receipt.
 
 These pin the claim the README makes: running AUTHORSHIP_RECEIPT_E3_SEALED.py
-reproduces certificate hash 33f78bde... and every document that quotes the
+reproduces certificate hash 5baf6526... and every document that quotes the
 hash quotes that same value. They check reproducibility of the receipt
 bytes only. They do not establish independent reproduction or any runtime
 correctness (see README "Current Evidence Status").
@@ -22,7 +22,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 GENERATOR = ROOT / "AUTHORSHIP_RECEIPT_E3_SEALED.py"
-GOLDEN_HASH = "33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5"
+GOLDEN_HASH = "5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0"
 HEX64 = re.compile(r"\b[0-9a-f]{64}\b")
 
 # Documents that quote the certificate hash. Each must quote it at least once

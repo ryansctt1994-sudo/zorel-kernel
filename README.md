@@ -32,7 +32,7 @@ The current receipt package records authorship intent, artifact-corpus metadata,
 ## Stable Certificate Hash
 
 ```text
-33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5
+5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0
 ```
 
 This hash is produced by `AUTHORSHIP_RECEIPT_E3_SEALED.py` using a deterministic sealed timestamp of `2026-06-07T00:00:00Z`.
@@ -48,7 +48,7 @@ python3 AUTHORSHIP_RECEIPT_E3_SEALED.py
 Expected certificate hash:
 
 ```text
-33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5
+5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0
 ```
 
 Then compare the hash against:

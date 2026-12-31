@@ -4,14 +4,19 @@
   "branch": "main",
   "evidence_stage": "E3_RECEIPTED",
   "sealed_at": "2026-06-07T00:00:00Z",
-  "last_updated": "2026-06-08T00:00:00-05:00",
+  "last_updated": "2026-12-30T00:00:00Z",
+  "reissue": {
+    "version": "1.1",
+    "reissued_at": "2026-12-30T00:00:00Z",
+    "supersedes_certificate_hash_prefix": "33f78bde",
+    "reason": "Corrects the declarant's roles: an inaccurate job title was removed."
+  },
   "declarant": {
     "name": "Ryan",
     "handle": "@TheraPantis",
     "role_family": [
       "Independent Systems Architect",
-      "AI Safety Engineer",
-      "SIS Director, Collinsville Community Unit School District 10"
+      "AI Safety Engineer"
     ]
   },
   "witness": {
@@ -19,7 +24,7 @@
     "motif": "(•ㅅ•)",
     "authority": "Witnesses but does not enforce; records without edit"
   },
-  "certificate_hash_sha256": "33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5",
+  "certificate_hash_sha256": "5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0",
   "hash_algorithm": "sha256(json.dumps(receipt, sort_keys=True, separators=(\",\", \":\")), excluding certificate_hash value)",
   "receipt_files": [
     {
@@ -110,7 +115,7 @@
     "python3 AUTHORSHIP_RECEIPT_E3_SEALED.py"
   ],
   "verification_expectation": {
-    "certificate_hash_sha256": "33f78bde8ba348bd24d291e8b871684e85f83a2687dae393a3a86079acdfe9f5"
+    "certificate_hash_sha256": "5baf6526f367f75ad2c02678d88219b09d4f914a0fd0996ed0003a45fb9675c0"
   },
   "status": "updated_with_keep_list"
 }
